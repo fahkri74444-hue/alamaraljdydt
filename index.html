@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الإعمار الجديدة للمقاولات العامة</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    header {
+      background-color: #004aad;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section:nth-child(even) {
+      background-color: #f5f8ff;
+    }
+
+    h2 {
+      color: #004aad;
+      margin-bottom: 20px;
+    }
+
+    .services, .projects {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 280px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background-color: #004aad;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    /* زر الواتساب */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+      z-index: 1000;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>شركة الإعمار الجديدة للمقاولات العامة</h1>
+    <p>نبني المستقبل بثقة وجودة عالية</p>
+  </header>
+
+  <section id="about">
+    <h2>من نحن</h2>
+    <p>شركة الإعمار الجديدة هي شركة ليبية رائدة في مجال المقاولات العامة، تقدم خدمات متكاملة في البناء والتشييد بأعلى معايير الجودة والمصداقية. نسعى لتحقيق التميز في كل مشروع نقوم به، من خلال فريق عمل محترف وخبرة تمتد عبر سنوات من العمل في مشاريع البنية التحتية والمباني السكنية والتجارية.</p>
+  </section>
+
+  <section id="services">
+    <h2>خدماتنا</h2>
+    <div class="services">
+      <div class="card">
+        <h3>البناء والتشييد</h3>
+        <p>تنفيذ مشاريع سكنية وتجارية بمواصفات هندسية دقيقة وجودة عالية.</p>
+      </div>
+      <div class="card">
+        <h3>أعمال الصيانة</h3>
+        <p>صيانة المباني والمنشآت وتحديثها لتواكب التطور العمراني الحديث.</p>
+      </div>
+      <div class="card">
+        <h3>البنية التحتية</h3>
+        <p>تنفيذ شبكات المياه والكهرباء والطرق بأعلى المعايير الفنية.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>مشاريعنا</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>مشروع سكني في بنغازي</h3>
+        <p>تنفيذ مجموعة من الفيلات السكنية بمواصفات فاخرة.</p>
+      </div>
+      <div class="card">
+        <h3>مبنى إداري تجاري</h3>
+        <p>إنشاء مبنى حديث يضم مكاتب ومحلات تجارية في قلب المدينة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <div class="contact-info">
+      <p>📍 العنوان: بنغازي - ليبيا</p>
+      <p>📞 الهاتف: <strong>0922093242</strong></p>
+      <p>✉️ البريد الإلكتروني: <strong>alamaraljdydt@gmail.com</strong></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة | شركة الإعمار الجديدة للمقاولات العامة</p>
+  </footer>
+
+  <!-- زر واتساب -->
+  <a class="whatsapp-btn" href="https://wa.me/218922093242" target="_blank" title="تواصل معنا عبر واتساب">💬</a>
+
+</body>
+</html>
